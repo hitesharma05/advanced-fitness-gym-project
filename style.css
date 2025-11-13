@@ -1,0 +1,308 @@
+/* ====== Global Styles ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+/* ====== Navbar ====== */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+header.scrolled {
+  background: #ff0000;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo span {
+  color: #ff0000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff0000;
+}
+
+/* ====== Hero Section ====== */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=1400&q=60") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  color: #ff0000;
+}
+
+.hero-content p {
+  margin: 15px 0;
+  font-size: 1.1rem;
+  color: #fff;
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #ff0000;
+}
+
+/* ====== Section Titles ====== */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  color: #ff0000;
+  margin-bottom: 15px;
+}
+
+/* ====== About Section ====== */
+.about {
+  background: #111;
+  color: #ccc;
+  line-height: 1.7;
+}
+
+/* ====== Programs Section ====== */
+.programs {
+  background: #000;
+}
+
+.program-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.card {
+  background: #111;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+  padding: 20px;
+  width: 280px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #ff0000;
+  color: #fff;
+}
+
+/* ====== Diet Menu Section ====== */
+.diet {
+  background: #111;
+}
+
+.diet-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* ====== BMI Calculator Section ====== */
+.bmi {
+  background: #000;
+  color: white;
+}
+
+.bmi-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.bmi-container input {
+  width: 250px;
+  padding: 10px;
+  border: 2px solid #ff0000;
+  border-radius: 5px;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.bmi-container input::placeholder {
+  color: #aaa;
+}
+
+#bmi-result {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #ff0000;
+  font-weight: bold;
+}
+
+/* ====== Membership Plan Section ====== */
+.membership {
+  background: #111;
+}
+
+.plan-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.plan {
+  background: #000;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+  padding: 20px;
+  width: 280px;
+  transition: 0.3s;
+}
+
+.plan.highlight {
+  background: #ff0000;
+  color: #fff;
+}
+
+.plan ul {
+  list-style: none;
+  padding: 10px 0;
+}
+
+.plan ul li {
+  margin: 5px 0;
+}
+
+/* ====== Contact Section ====== */
+.contact {
+  background: #000;
+  color: #ccc;
+}
+
+/* ====== WhatsApp Buttons ====== */
+.whatsapp-btn {
+  background-color: #25d366;
+  color: #000;
+  font-weight: 600;
+  margin-top: 15px;
+  display: inline-block;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebd5b;
+  color: #fff;
+}
+
+/* Floating WhatsApp Icon */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25d366;
+  color: white;
+  font-size: 28px;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  transition: 0.3s;
+  z-index: 100;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebd5b;
+  transform: scale(1.1);
+}
+
+/* ====== Footer ====== */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+  font-size: 0.9rem;
+  border-top: 2px solid #ff0000;
+}
+
+.credit span {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .program-cards, .diet-cards, .plan-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
